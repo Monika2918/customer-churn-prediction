@@ -1,34 +1,31 @@
-# Customer Churn Prediction
-
----
+# Customer Churn Prediction – Project Progress
 
 ## 1. PROJECT OVERVIEW
 
 Customer Churn Prediction is a Machine Learning project that aims to identify customers who are likely to stop using a company's services.
 
-Customer churn is an important business problem because retaining existing customers can help businesses reduce losses and improve customer satisfaction.
-
-This project uses customer information and service-related data to build a classification model that predicts whether a customer will churn.
+The project uses the IBM Telco Customer Churn dataset to understand customer behaviour, identify patterns associated with churn, train classification models, and build a simple prediction dashboard.
 
 ## 2. PROJECT OBJECTIVES
 
 - Understand customer behaviour using Exploratory Data Analysis (EDA).
 - Clean and preprocess the dataset.
-- Identify factors that may influence customer churn.
+- Identify factors associated with customer churn.
 - Perform feature engineering.
 - Build and train Machine Learning classification models.
 - Evaluate and compare model performance.
-- Improve the model where necessary.
-- Develop a simple customer churn prediction system.
-- Document the complete project and publish it on GitHub.
+- Save the selected trained model.
+- Develop an interactive customer churn prediction dashboard.
+- Document the project and publish it on GitHub.
 
 ## 3. DATASET INFORMATION
 
 - **Dataset:** IBM Telco Customer Churn Dataset
-- **Original file:** `WA_Fn-UseC_-Telco-Customer-Churn.csv`
-- **Total original records:** 7,043
+- **Original records:** 7,043
 - **Original columns:** 21
 - **Target variable:** `Churn`
+- **Records after preprocessing:** 7,032
+- **Input features after encoding:** 30
 
 ### Dataset Features
 
@@ -41,11 +38,6 @@ This project uses customer information and service-related data to build a class
 - Total charges
 - Customer churn status
 
-### Target Variable
-
-- `No` = Customer did not leave.
-- `Yes` = Customer left.
-
 ## 4. TECHNOLOGIES AND LIBRARIES
 
 ### Programming Language
@@ -55,11 +47,14 @@ This project uses customer information and service-related data to build a class
 - Jupyter Notebook
 
 ### Python Libraries
-- **Pandas** – Data manipulation and analysis
-- **NumPy** – Numerical operations
-- **Matplotlib** – Data visualization
-- **Seaborn** – Statistical visualization
-- **Scikit-learn** – Machine Learning and model evaluation
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Streamlit
+- Plotly
+- Joblib
 
 ### Version Control
 - Git and GitHub
@@ -67,40 +62,40 @@ This project uses customer information and service-related data to build a class
 ## 5. PROJECT WORKFLOW – 10 DAYS
 
 ### DAY 1: PROJECT SETUP AND DATASET COLLECTION
+- Created the project folder structure.
+- Set up the development environment.
+- Installed the required Python libraries.
+- Downloaded the IBM Telco Customer Churn dataset.
+- Loaded the dataset using Pandas.
+- Inspected the dataset.
 
-- Create the project repository on GitHub.
-- Set up the local project folder structure.
-- Install and verify the required Python libraries.
-- Download and extract the dataset.
-- Load the dataset using Pandas.
-- Inspect the first few records.
+**Status:** Completed
 
 ### DAY 2: EXPLORATORY DATA ANALYSIS (EDA)
+- Studied the dataset structure.
+- Generated descriptive statistics.
+- Identified missing values.
+- Analyzed the target variable distribution.
+- Studied customer churn by contract type.
+- Analyzed customer tenure and monthly charges.
+- Created visualizations to understand customer behaviour.
 
-- Understand the dataset structure using `shape`, `head()` and `info()`.
-- Generate descriptive statistics.
-- Identify missing values.
-- Study the distribution of the target variable.
-- Analyze customer churn by contract type.
-- Analyze customer tenure and monthly charges.
-- Create visualizations to understand customer behaviour.
-- Identify patterns associated with churn.
+**Status:** Completed
 
 ### DAY 3: DATA CLEANING AND PREPROCESSING
+- Created a working copy of the original dataset.
+- Converted `TotalCharges` into numerical format.
+- Identified and handled missing values.
+- Removed 11 records with missing `TotalCharges` values.
+- Removed the unnecessary `customerID` column.
+- Separated input features and target variable.
+- Converted the target variable into numerical labels.
+- Applied One-Hot Encoding to categorical features.
+- Saved the processed feature and target datasets.
 
-- Create a working copy of the original dataset.
-- Convert `TotalCharges` into a numerical data type.
-- Identify and handle missing values.
-- Check for duplicate records.
-- Remove the unnecessary `customerID` column.
-- Separate input features and target variable.
-- Convert the target variable into numerical labels.
-- Apply One-Hot Encoding to categorical features.
-- Save the processed feature and target datasets.
-- - Removed 11 records with missing TotalCharges values.
+**Status:** Completed
 
 ### DAY 4: FEATURE ENGINEERING AND DATA PREPARATION
-
 - Reviewed the processed input features.
 - Loaded the processed feature and target datasets.
 - Split the dataset into training and testing sets.
@@ -109,71 +104,66 @@ This project uses customer information and service-related data to build a class
 - Transformed training and testing features.
 - Verified the scaled feature values.
 
-### DAY 5: FIRST MACHINE LEARNING MODEL – LOGISTIC REGRESSION
+**Status:** Completed
 
+### DAY 5: LOGISTIC REGRESSION MODEL
 - Understood supervised learning and classification.
 - Created a Logistic Regression model using Scikit-learn.
 - Trained the model using training data.
 - Generated predictions on test data.
-- Compared actual and predicted values.
-- Evaluated the model using accuracy score.
-- Achieved an initial test accuracy of 80.38%.
-- Understood the importance of feature scaling.
+- Evaluated the model using classification metrics.
+- Achieved an initial test accuracy of approximately 80.38%.
+
+**Status:** Completed
 
 ### DAY 6: ADDITIONAL MACHINE LEARNING MODELS
+- Trained a Decision Tree classifier.
+- Trained a Random Forest classifier.
+- Generated predictions using both models.
+- Compared their performance with Logistic Regression.
 
-- Understand Decision Tree classification.
-- Train a Decision Tree model.
-- Understand Random Forest classification.
-- Train a Random Forest model.
-- Generate predictions using both models.
-- Compare their initial performance.
+**Status:** Completed
 
 ### DAY 7: MODEL EVALUATION AND COMPARISON
+- Evaluated models using accuracy, precision, recall and F1-score.
+- Analyzed confusion matrices.
+- Compared the performance of different classification models.
+- Studied false positives and false negatives.
+- Reviewed the impact of different classification thresholds.
 
-Evaluate model performance using:
-
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion Matrix
-- ROC-AUC score
-
-Additional activities:
-
-- Compare the trained models.
-- Understand false positives and false negatives.
-- Identify the most suitable model based on evaluation results.
+**Status:** Completed
 
 ### DAY 8: MODEL IMPROVEMENT
+- Studied class imbalance in the dataset.
+- Experimented with class weighting.
+- Compared different prediction thresholds.
+- Evaluated model performance after these changes.
+- Reviewed feature importance.
+- Selected Logistic Regression for the initial prediction application.
 
-- Study the class imbalance in the dataset.
-- Explore suitable techniques for handling class imbalance.
-- Experiment with model hyperparameters.
-- Apply appropriate model improvement techniques.
-- Compare improved models with their initial versions.
-- Select a model based on evaluation results.
+**Status:** Completed
 
 ### DAY 9: PREDICTION SYSTEM AND VISUALIZATIONS
+- Saved the trained model.
+- Saved the scaler and feature names.
+- Developed an interactive Streamlit application.
+- Added customer input fields for churn prediction.
+- Integrated the saved model into the application.
+- Displayed churn probability and prediction results.
+- Created interactive visualizations using Plotly.
+- Added customer and churn analysis sections.
 
-- Prepare the selected model for predictions.
-- Build a simple customer churn prediction interface.
-- Accept customer details as input.
-- Predict whether a customer is likely to churn.
-- Display the prediction result.
-- Create useful visualizations to explain model insights.
+**Status:** Completed – Initial Dashboard Version
 
-### DAY 10: FINAL DOCUMENTATION AND GITHUB
+### DAY 10: DOCUMENTATION AND GITHUB
+- Organized the project files and folders.
+- Prepared project documentation.
+- Updated the project README.
+- Documented the model comparison results.
+- Prepared the Streamlit application for execution.
+- Organized the project for GitHub presentation.
 
-- Organize the project files and folders.
-- Save the final trained model.
-- Complete the project README.
-- Document the methodology and results.
-- Add relevant visualizations.
-- Upload the final notebooks, code and required files to GitHub.
-- Review the complete project.
-- Prepare an explanation for interviews and portfolio presentations.
+**Status:** Documentation and GitHub updates in progress
 
 ## 6. DATA PREPROCESSING SUMMARY
 
@@ -184,6 +174,7 @@ The preprocessing workflow includes:
 - Converting categorical variables into numerical features.
 - Encoding the target variable.
 - Preparing separate feature and target datasets.
+- Applying feature scaling.
 
 ### Processed Dataset Details
 
@@ -191,11 +182,52 @@ The preprocessing workflow includes:
 |---|---:|
 | Customer records | 7,032 |
 | Input features | 30 |
-| Target variable | Churn |
-| No churn | 0 |
-| Churn | 1 |
+| No churn | 5,163 |
+| Churn | 1,869 |
 
-## 7. PROJECT FOLDER STRUCTURE
+## 7. MODEL PERFORMANCE COMPARISON
+
+The following results were obtained during model evaluation:
+
+| Model | Accuracy | Precision | Recall | F1-score |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 80.38% | 64.76% | 57.49% | 60.91% |
+| Decision Tree | 71.64% | 46.61% | 45.99% | 46.30% |
+| Random Forest | 78.82% | 62.34% | 51.34% | 56.31% |
+
+Additional experiments were performed using different classification thresholds and class weighting.
+
+**Initial selected model:** Logistic Regression
+
+**Reason:** It achieved the highest accuracy among the compared models and provided a suitable starting point for the prediction application.
+
+## 8. SAVED MODEL FILES
+
+The following model artifacts were saved:
+
+- `churn_model.pkl` – Trained Logistic Regression model.
+- `scaler.pkl` – Saved StandardScaler.
+- `feature_names.pkl` – Saved input feature names.
+
+These files are used by the Streamlit application to generate predictions.
+
+## 9. STREAMLIT DASHBOARD FEATURES
+
+The project includes an interactive dashboard developed using Streamlit and Plotly.
+
+### Dashboard Sections
+
+- **Customer Overview:** Displays customer count and churn statistics.
+- **Churn Distribution:** Visualizes churned and retained customers.
+- **Customer Analysis:** Examines churn patterns across contract types.
+- **Churn Insights:** Displays churn patterns by payment method.
+- **Churn Prediction:** Accepts customer details and predicts churn probability.
+- **Model Performance:** Displays model comparison results.
+- **Business Recommendations:** Presents insights based on the dataset analysis.
+
+**Note:** The current prediction interface uses selected customer inputs. Some model features are assigned default values, so the prediction interface can be improved further.
+
+## 10. PROJECT FOLDER STRUCTURE
 
 ```text
 customer-churn-prediction/
@@ -203,62 +235,72 @@ customer-churn-prediction/
 ├── data/
 │   ├── WA_Fn-UseC_-Telco-Customer-Churn.csv
 │   ├── X_processed.csv
-│   └── y_processed.csv
+│   ├── y_processed.csv
+│   ├── model_comparison.csv
+│   └── feature_importance.csv
 │
 ├── notebooks/
-│   └── 01_eda.ipynb
+│   └── Customer_Churn_Prediction.ipynb
+│
+├── models/
+│   ├── churn_model.pkl
+│   ├── scaler.pkl
+│   └── feature_names.pkl
 │
 ├── src/
-├── models/
+│   └── app.py
+│
 ├── visualizations/
+│   └── feature_importance.png
 │
 ├── README.md
 └── PROJECT_PROGRESS.md
 ```
 
-Additional files and notebooks may be added as the project develops.
+## 11. LEARNING OUTCOMES
 
-## 8. EXPECTED FINAL DELIVERABLES
+- Data cleaning and preprocessing.
+- Exploratory Data Analysis.
+- Feature engineering.
+- Categorical encoding.
+- Classification algorithms.
+- Training and testing datasets.
+- Model evaluation.
+- Class imbalance handling.
+- Classification threshold experimentation.
+- Model saving and loading.
+- Streamlit application development.
+- Interactive data visualization.
+- GitHub project management.
 
-- Cleaned and processed dataset
-- Exploratory Data Analysis notebook
-- Feature engineering and preprocessing workflow
-- Trained Machine Learning models
-- Model evaluation and comparison
-- Final selected model
-- Customer churn prediction system
-- Project visualizations
-- GitHub documentation
+## 12. CURRENT PROJECT STATUS
 
-## 9. LEARNING OUTCOMES
-
-By completing this project, the following concepts and skills will be practiced:
-
-- Data cleaning and preprocessing
-- Exploratory Data Analysis
-- Feature engineering
-- Categorical encoding
-- Classification algorithms
-- Training and testing datasets
-- Model evaluation
-- Class imbalance handling
-- Model improvement
-- Python programming with Pandas and Scikit-learn
-- GitHub project management
-
-## 10. PROJECT STATUS
-
-This project is being developed as a 10-day hands-on Machine Learning project.
-
-Completed:
+**Completed:**
 - Day 1: Project Setup and Dataset Collection
 - Day 2: Exploratory Data Analysis
 - Day 3: Data Cleaning and Preprocessing
 - Day 4: Feature Engineering and Data Preparation
 - Day 5: Logistic Regression Model
+- Day 6: Additional Machine Learning Models
+- Day 7: Model Evaluation and Comparison
+- Day 8: Model Improvement Experiments
+- Day 9: Initial Streamlit Prediction Dashboard
 
-Current Model:
-- Algorithm: Logistic Regression
-- Initial Test Accuracy: 80.38%
+**In Progress:**
+- Day 10: Final Documentation and GitHub Updates
+- Final project review and presentation preparation
 
-The model will be further evaluated and compared with other classification algorithms.
+### Current Model
+
+- **Algorithm:** Logistic Regression
+- **Initial Test Accuracy:** 80.38%
+- **Saved Model:** `churn_model.pkl`
+- **Application:** Streamlit Dashboard
+
+### Future Improvements
+
+- Improve the prediction interface by including the remaining model features.
+- Test the prediction system with more customer scenarios.
+- Improve model evaluation and validation.
+- Deploy the Streamlit application.
+- Add screenshots and a project demonstration to GitHub.
