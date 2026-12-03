@@ -2,18 +2,21 @@
 
 ## About the Project
 
-This project is about predicting customer churn using Python and Machine Learning.
+This project focuses on predicting customer churn using Python and Machine Learning.
 
-Customer churn means when a customer stops using a company's services. In this project, I used the Telco Customer Churn dataset to understand customer behaviour and identify patterns that may be related to churn.
+Customer churn happens when a customer stops using a company's services. In this project, I used the IBM Telco Customer Churn dataset to understand customer behaviour, identify churn patterns and build machine learning models to predict customers who may leave.
+
+I also developed an interactive dashboard using Streamlit to visualize customer data, explore churn insights and generate churn predictions.
 
 ## Objectives
 
-- Understand customer data through analysis.
+- Understand customer data through exploratory data analysis.
 - Clean and prepare the dataset.
-- Find patterns related to customer churn.
-- Build machine learning models.
-- Compare model performance.
-- Predict whether a customer is likely to leave.
+- Identify patterns related to customer churn.
+- Build and evaluate machine learning models.
+- Compare model performance using different evaluation metrics.
+- Predict whether a customer is likely to churn.
+- Present insights through an interactive dashboard.
 
 ## Tools and Technologies
 
@@ -24,17 +27,22 @@ Customer churn means when a customer stops using a company's services. In this p
 - Seaborn
 - Scikit-learn
 - Jupyter Notebook
+- Streamlit
+- Plotly
+- Joblib
 
 ## Dataset
 
 I used the IBM Telco Customer Churn dataset.
 
-It contains information about customers, including:
+The dataset contains 7,043 customer records and 21 columns, including:
+
 - Gender and senior citizen status
 - Tenure
 - Monthly and total charges
 - Contract type
 - Internet services
+- Payment methods
 - Churn status
 
 ## Work Done
@@ -48,9 +56,11 @@ It contains information about customers, including:
 7. Applied feature scaling.
 8. Trained different machine learning models.
 9. Compared model performance.
-10. Tried different classification thresholds.
+10. Experimented with different classification thresholds.
 11. Handled class imbalance using class weights.
 12. Analyzed feature importance.
+13. Saved the trained model, scaler and feature names.
+14. Developed an interactive Streamlit dashboard.
 
 ## Models Used
 
@@ -70,6 +80,19 @@ It contains information about customers, including:
 | Random Forest | 78.82% | 62.34% | 51.34% | 56.31% |
 | Weighted Logistic Regression | 72.64% | 49.09% | 79.68% | 60.75% |
 
+## Dashboard Features
+
+The project includes an interactive dashboard built using Streamlit.
+
+Main features:
+
+- **Customer Overview:** Displays total customers, churned customers, retention rate and churn rate.
+- **Customer Analysis:** Visualizes customer distribution and churn rates by contract type.
+- **Churn Insights:** Analyzes churn patterns across different payment methods.
+- **Churn Prediction:** Accepts customer details and predicts churn probability using the saved Logistic Regression model.
+- **Model Performance:** Compares accuracy, precision, recall and F1 scores.
+- **Business Recommendations:** Displays insights based on observed customer churn patterns.
+
 ## Some Observations
 
 - Customers with month-to-month contracts had a higher churn rate.
@@ -84,23 +107,58 @@ It contains information about customers, including:
 customer-churn-prediction/
 │
 ├── data/
+│   ├── WA_Fn-UseC_-Telco-Customer-Churn.csv
+│   ├── final_model_comparison.csv
+│   └── other processed datasets and results
+│
 ├── models/
+│   ├── churn_model.pkl
+│   ├── scaler.pkl
+│   └── feature_names.pkl
+│
 ├── notebooks/
+│   └── Customer_Churn_Prediction.ipynb
+│
 ├── src/
+│   └── app.py
+│
 ├── visualizations/
+│   └── feature_importance.png
+│
+├── PROJECT_PROGRESS.md
 ├── .gitignore
 └── README.md
 ```
 
-## How to Run
+## How to Run the Project
 
-Install the required libraries:
+### 1. Clone the repository
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-Start Jupyter Notebook:
+### 2. Open the project folder
+
+```bash
+cd customer-churn-prediction
+```
+
+### 3. Install the required libraries
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter streamlit plotly joblib
+```
+
+### 4. Run the Streamlit dashboard
+
+```bash
+python -m streamlit run src/app.py
+```
+
+The dashboard will open in your browser.
+
+### 5. Run the Jupyter Notebook
 
 ```bash
 jupyter notebook
@@ -114,4 +172,6 @@ Through this project, I learned how to work with customer data, perform data pre
 
 I also understood the importance of precision, recall and F1 score when working with imbalanced datasets.
 
-**Project Status:** Completed
+Developing the Streamlit dashboard helped me apply machine learning concepts in an interactive application and present analytical insights in a more understandable way.
+
+**Project Status:** Completed – Initial Dashboard Version
