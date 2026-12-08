@@ -45,6 +45,13 @@ The dataset contains 7,043 customer records and 21 columns, including:
 - Payment methods
 - Churn status
 
+  ### Processed Dataset Details
+
+- Original records: 7,043
+- Records after preprocessing: 7,032
+- Input features after encoding: 30
+- Target variable: `Churn`
+
 ## Work Done
 
 1. Loaded and explored the dataset.
