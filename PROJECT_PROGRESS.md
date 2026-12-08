@@ -233,19 +233,22 @@ The project includes an interactive dashboard developed using Streamlit and Plot
 customer-churn-prediction/
 │
 ├── data/
-│   ├── WA_Fn-UseC_-Telco-Customer-Churn.csv
+│   ├── .gitkeep
 │   ├── X_processed.csv
 │   ├── y_processed.csv
+│   ├── feature_importance.csv
+│   ├── final_model_comparison.csv
 │   ├── model_comparison.csv
-│   └── feature_importance.csv
-│
-├── notebooks/
-│   └── Customer_Churn_Prediction.ipynb
+│   ├── threshold_comparison.csv
+│   └── weighted_model_results.csv
 │
 ├── models/
 │   ├── churn_model.pkl
 │   ├── scaler.pkl
 │   └── feature_names.pkl
+│
+├── notebooks/
+│   └── Customer_Churn_Prediction.ipynb
 │
 ├── src/
 │   └── app.py
