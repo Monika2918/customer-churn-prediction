@@ -99,6 +99,7 @@ Main features:
 - **Churn Prediction:** Accepts customer details and predicts churn probability using the saved Logistic Regression model.
 - **Model Performance:** Compares accuracy, precision, recall and F1 scores.
 - **Business Recommendations:** Displays insights based on observed customer churn patterns.
+- > **Note:** The current prediction interface uses selected customer inputs, while some model features are assigned default values. The prediction interface can be improved further by collecting all model features.
 
 ## Some Observations
 
@@ -142,7 +143,7 @@ customer-churn-prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Monika2918/customer-churn-prediction.git
 ```
 
 ### 2. Open the project folder
@@ -181,4 +182,4 @@ I also understood the importance of precision, recall and F1 score when working 
 
 Developing the Streamlit dashboard helped me apply machine learning concepts in an interactive application and present analytical insights in a more understandable way.
 
-**Project Status:** Completed – Initial Dashboard Version
+**Project Status:** Completed – Initial Streamlit Dashboard Version
