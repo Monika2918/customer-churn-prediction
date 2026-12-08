@@ -163,7 +163,7 @@ The project uses the IBM Telco Customer Churn dataset to understand customer beh
 - Prepared the Streamlit application for execution.
 - Organized the project for GitHub presentation.
 
-**Status:** Documentation and GitHub updates in progress
+**Status:** Documentation and GitHub upload completed – Final testing and review pending
 
 ## 6. DATA PREPROCESSING SUMMARY
 
